@@ -1,4 +1,4 @@
-# Secure Coding Refuelled - Lunch & Learn
+# Benchmarking LLM's on Offense: Human vs Machine, web CTF edition
 
 #### Speakers
 
